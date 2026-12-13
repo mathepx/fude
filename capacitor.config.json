@@ -1,0 +1,6 @@
+{
+  "appId": "com.mathepx.fude",
+  "appName": "Fude",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0F0F0E" }
+}

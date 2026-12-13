@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Fude</string>
+    <string name="title_activity_main">Fude</string>
+    <string name="package_name">com.mathepx.fude</string>
+    <string name="custom_url_scheme">com.mathepx.fude</string>
+</resources>
